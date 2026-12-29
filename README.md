@@ -6,4 +6,4 @@ Record your mouse once, edit the recording like a video clip, and repeat it in t
 2. Unzip it.
 3. Open `Firepad.exe`.
 
-Works on Windows 10 and 11.
+For Windows 11. If Windows shows a warning, see https://getfirepad.vercel.app/#warning
