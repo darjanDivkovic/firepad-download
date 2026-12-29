@@ -2,7 +2,7 @@
 
 Record your mouse once, edit the recording like a video clip, and repeat it in the window you choose.
 
-[**Download for Windows**](https://github.com/darjanDivkovic/firepad-download/releases/latest/download/Firepad-windows.zip) · [Website](https://getfirepad.vercel.app) · [Watch the film](https://youtu.be/5frjz54uj8Y)
+[**Download for Windows**](https://github.com/darjanDivkovic/firepad-download/releases/latest/download/Firepad-windows.zip) · [Website](https://getfirepad.vercel.app) · [One-minute tutorial](https://youtu.be/FnTp4zQgEbk) · [Watch the film](https://youtu.be/5frjz54uj8Y)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/dark.png">
@@ -36,6 +36,7 @@ Your recordings and their pictures stay on your PC. [Privacy](https://getfirepad
 
 ## Guides
 
+- [Record mouse clicks and play them back](https://getfirepad.vercel.app/blog/how-to-record-mouse-clicks-windows-11/)
 - [Run a macro in the background without moving your mouse](https://getfirepad.vercel.app/blog/run-mouse-macro-in-background/)
 - [Loop a mouse macro with a delay between repeats](https://getfirepad.vercel.app/blog/loop-mouse-macro-with-delay/)
 - [TinyTask alternative for macros you need to edit](https://getfirepad.vercel.app/blog/tinytask-alternative/)
