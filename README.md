@@ -2,7 +2,7 @@
 
 Record your mouse once, edit the recording like a video clip, and repeat it in the window you choose.
 
-[**Download for Windows**](https://github.com/darjanDivkovic/firepad-download/releases/latest/download/Firepad-windows.zip) · [Website](https://getfirepad.vercel.app) · [One-minute tutorial](https://youtu.be/FnTp4zQgEbk) · [Watch the film](https://youtu.be/5frjz54uj8Y)
+[**Download for Windows**](https://github.com/darjanDivkovic/firepad-download/releases/latest/download/Firepad-windows.zip) · [Website](https://firepad.cloudsforge.com) · [One-minute tutorial](https://youtu.be/FnTp4zQgEbk) · [Watch the film](https://youtu.be/5frjz54uj8Y)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/dark.png">
@@ -29,16 +29,16 @@ Record your mouse once, edit the recording like a video clip, and repeat it in t
 ## Start
 
 1. Download `Firepad-windows.zip` from the [latest release](https://github.com/darjanDivkovic/firepad-download/releases/latest) and unzip it.
-2. Open `Firepad.exe`. If Windows shows a warning, [here is why and what to do](https://getfirepad.vercel.app/#warning).
+2. Open `Firepad.exe`. If Windows shows a warning, [here is why and what to do](https://firepad.cloudsforge.com/#warning).
 3. Press F9, click through your task, and press F9 again. Press F10 to run it.
 
-Your recordings and their pictures stay on your PC. [Privacy](https://getfirepad.vercel.app/privacy/)
+Your recordings and their pictures stay on your PC. [Privacy](https://firepad.cloudsforge.com/privacy/)
 
 ## Guides
 
-- [Record mouse clicks and play them back](https://getfirepad.vercel.app/blog/how-to-record-mouse-clicks-windows-11/)
-- [Run a macro in the background without moving your mouse](https://getfirepad.vercel.app/blog/run-mouse-macro-in-background/)
-- [Loop a mouse macro with a delay between repeats](https://getfirepad.vercel.app/blog/loop-mouse-macro-with-delay/)
-- [TinyTask alternative for macros you need to edit](https://getfirepad.vercel.app/blog/tinytask-alternative/)
+- [Record mouse clicks and play them back](https://firepad.cloudsforge.com/blog/how-to-record-mouse-clicks-windows-11/)
+- [Run a macro in the background without moving your mouse](https://firepad.cloudsforge.com/blog/run-mouse-macro-in-background/)
+- [Loop a mouse macro with a delay between repeats](https://firepad.cloudsforge.com/blog/loop-mouse-macro-with-delay/)
+- [TinyTask alternative for macros you need to edit](https://firepad.cloudsforge.com/blog/tinytask-alternative/)
 
 This repository holds the downloads, not the source code. Found a problem? [Open an issue](https://github.com/darjanDivkovic/firepad-download/issues).
